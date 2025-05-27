@@ -5,14 +5,14 @@ __metadata:
   version: 8
   cacheKey: 10c0
 
-"@asteasolutions/zod-to-openapi@npm:^7.1.0":
-  version: 7.1.1
-  resolution: "@asteasolutions/zod-to-openapi@npm:7.1.1"
+"@asteasolutions/zod-to-openapi@npm:^7.3.0":
+  version: 7.3.2
+  resolution: "@asteasolutions/zod-to-openapi@npm:7.3.2"
   dependencies:
     openapi3-ts: "npm:^4.1.2"
   peerDependencies:
     zod: ^3.20.2
-  checksum: 10c0/4875cd97b6474cd7f10d0bb8d23139dd169e333197f7905bf30620ff8a103a5224de295629a295c055736e32369718061a3a773b067222fed7875c8c20ba37ad
+  checksum: 10c0/a30b55f0b8468eb9e75cb9e9124480717833f09cffe27d7af76766420d0829572938827ee806186b1847511097b271426f1e68ca472d03cfbfeb077e09fe1b93
   languageName: node
   linkType: hard
 
@@ -610,26 +610,26 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@hono/zod-openapi@npm:^0.18.1":
-  version: 0.18.1
-  resolution: "@hono/zod-openapi@npm:0.18.1"
+"@hono/zod-openapi@npm:^0.19.7":
+  version: 0.19.7
+  resolution: "@hono/zod-openapi@npm:0.19.7"
   dependencies:
-    "@asteasolutions/zod-to-openapi": "npm:^7.1.0"
-    "@hono/zod-validator": "npm:^0.4.1"
+    "@asteasolutions/zod-to-openapi": "npm:^7.3.0"
+    "@hono/zod-validator": "npm:^0.6.0"
   peerDependencies:
     hono: ">=4.3.6"
     zod: 3.*
-  checksum: 10c0/f46e6add2ee21a7538556ae417846acde8844e0e854b3a95aab96e44e4c915407e6ae316bec36eb12b10155431efc12000dc93b79e1523735b9be898ceb25234
+  checksum: 10c0/4cb381cba6f93deaf6f53cfccb968252fa5a4b88628a72c0e99792592e6e24fba1b1abf20230191bbca4d038dcf9ebbb9586ad41f5572f354ea778ffbead34e7
   languageName: node
   linkType: hard
 
-"@hono/zod-validator@npm:^0.4.1":
-  version: 0.4.1
-  resolution: "@hono/zod-validator@npm:0.4.1"
+"@hono/zod-validator@npm:^0.6.0":
+  version: 0.6.0
+  resolution: "@hono/zod-validator@npm:0.6.0"
   peerDependencies:
     hono: ">=3.9.0"
     zod: ^3.19.1
-  checksum: 10c0/30c23d247806f5775e85b42f3ae6634edcadf9e17f62ef085812c6710f57f2e856fe23b14b1cff686f442a3d298024551b5c2affd28301a08f9c8bfea966c073
+  checksum: 10c0/8c9c96b5e1311a45de5789b12fda7240862144aecca3fc6f5936bc0e3d710ddaa90b736c91dae657191d6a6510f68828e98a5cc2e342d3096c01d2b5a65a71af
   languageName: node
   linkType: hard
 
@@ -3869,7 +3869,7 @@ __metadata:
     "@hono/node-server": "npm:^1.14.1"
     "@hono/sentry": "npm:^1.2.1"
     "@hono/swagger-ui": "npm:0.5.1"
-    "@hono/zod-openapi": "npm:^0.18.1"
+    "@hono/zod-openapi": "npm:^0.19.7"
     "@react-email/components": "npm:0.0.41"
     "@react-email/render": "npm:1.1.2"
     "@types/html-to-text": "npm:^9.0.4"
