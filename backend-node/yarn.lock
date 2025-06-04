@@ -3784,9 +3784,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-email@npm:4.0.13":
-  version: 4.0.13
-  resolution: "react-email@npm:4.0.13"
+"react-email@npm:4.0.16":
+  version: 4.0.16
+  resolution: "react-email@npm:4.0.16"
   dependencies:
     "@babel/parser": "npm:^7.27.0"
     "@babel/traverse": "npm:^7.27.0"
@@ -3804,7 +3804,7 @@ __metadata:
     socket.io: "npm:^4.8.1"
   bin:
     email: dist/cli/index.mjs
-  checksum: 10c0/6946e47c42f0ecc1a39cd42e3ec4851b64aab56fbb67f2104fbc10669481af08d57a89203832709ac9a0041ead8ecb514574a7a34951c893c22db14a5a86a966
+  checksum: 10c0/b019c3c3afe14d6f898fd3085a4dfbc42d994ac6ef860d54984bb89283aef972eb54be99e9e44a66b122c4d6a352e02b54a506f011ab8d2d4d31fe70f3ba9bc7
   languageName: node
   linkType: hard
 
@@ -3885,7 +3885,7 @@ __metadata:
     prettier: "npm:3.5.3"
     react: "npm:^19.1.0"
     react-dom: "npm:^19.1.0"
-    react-email: "npm:4.0.13"
+    react-email: "npm:4.0.16"
     tsx: "npm:^4.19.4"
     typescript: "npm:^5.8.3"
     zod: "npm:^3.24.4"
