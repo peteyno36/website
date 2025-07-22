@@ -5,14 +5,14 @@ __metadata:
   version: 8
   cacheKey: 10c0
 
-"@asteasolutions/zod-to-openapi@npm:^7.1.0":
-  version: 7.1.1
-  resolution: "@asteasolutions/zod-to-openapi@npm:7.1.1"
+"@asteasolutions/zod-to-openapi@npm:^8.0.0":
+  version: 8.0.0
+  resolution: "@asteasolutions/zod-to-openapi@npm:8.0.0"
   dependencies:
     openapi3-ts: "npm:^4.1.2"
   peerDependencies:
-    zod: ^3.20.2
-  checksum: 10c0/4875cd97b6474cd7f10d0bb8d23139dd169e333197f7905bf30620ff8a103a5224de295629a295c055736e32369718061a3a773b067222fed7875c8c20ba37ad
+    zod: ^4.0.0
+  checksum: 10c0/b522d074832fb137dca724c8bd4bb134c7b4d4cad12c247ed3c864f993923b3475fc06580e6e1cbc4fd8641cd361679bbe1dd87c9bb42e142bc056d96d59fbc8
   languageName: node
   linkType: hard
 
@@ -610,26 +610,27 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@hono/zod-openapi@npm:^0.18.1":
-  version: 0.18.1
-  resolution: "@hono/zod-openapi@npm:0.18.1"
+"@hono/zod-openapi@npm:^1.0.2":
+  version: 1.0.2
+  resolution: "@hono/zod-openapi@npm:1.0.2"
   dependencies:
-    "@asteasolutions/zod-to-openapi": "npm:^7.1.0"
-    "@hono/zod-validator": "npm:^0.4.1"
+    "@asteasolutions/zod-to-openapi": "npm:^8.0.0"
+    "@hono/zod-validator": "npm:^0.7.2"
+    openapi3-ts: "npm:^4.5.0"
   peerDependencies:
     hono: ">=4.3.6"
-    zod: 3.*
-  checksum: 10c0/f46e6add2ee21a7538556ae417846acde8844e0e854b3a95aab96e44e4c915407e6ae316bec36eb12b10155431efc12000dc93b79e1523735b9be898ceb25234
+    zod: ^4.0.0
+  checksum: 10c0/3126795184931ccf1aa6daf68b5321f4ec7b9fed3fae8b3e76b72a4b641741633652f0293c2ef95d0117c5a53a0fd5fd232e23e770ec20661d30fa7c2d04bfad
   languageName: node
   linkType: hard
 
-"@hono/zod-validator@npm:^0.4.1":
-  version: 0.4.1
-  resolution: "@hono/zod-validator@npm:0.4.1"
+"@hono/zod-validator@npm:^0.7.2":
+  version: 0.7.2
+  resolution: "@hono/zod-validator@npm:0.7.2"
   peerDependencies:
     hono: ">=3.9.0"
-    zod: ^3.19.1
-  checksum: 10c0/30c23d247806f5775e85b42f3ae6634edcadf9e17f62ef085812c6710f57f2e856fe23b14b1cff686f442a3d298024551b5c2affd28301a08f9c8bfea966c073
+    zod: ^3.25.0 || ^4.0.0
+  checksum: 10c0/39471e33bb96163496d88919f86efee1f1ff9ee2bf9f2a2e12e2dd2d8f090c56c57abc38e58a707018e2e4da0e5a06d4a631a57d10a524fa8e70d3bbaa75ca45
   languageName: node
   linkType: hard
 
@@ -3510,6 +3511,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"openapi3-ts@npm:^4.5.0":
+  version: 4.5.0
+  resolution: "openapi3-ts@npm:4.5.0"
+  dependencies:
+    yaml: "npm:^2.8.0"
+  checksum: 10c0/97de2d24e9ceffb89e1388e137e4a6e17ee57a02dce0c938a5e98b1338ac72b31e8b2ce8dd28945ad43fae8bee2a145892cb548ba5ae60b0930f1b6b79b0747d
+  languageName: node
+  linkType: hard
+
 "optionator@npm:^0.9.3":
   version: 0.9.4
   resolution: "optionator@npm:0.9.4"
@@ -3869,7 +3879,7 @@ __metadata:
     "@hono/node-server": "npm:^1.14.1"
     "@hono/sentry": "npm:^1.2.1"
     "@hono/swagger-ui": "npm:0.5.1"
-    "@hono/zod-openapi": "npm:^0.18.1"
+    "@hono/zod-openapi": "npm:^1.0.2"
     "@react-email/components": "npm:0.0.41"
     "@react-email/render": "npm:1.1.2"
     "@types/html-to-text": "npm:^9.0.4"
@@ -4569,6 +4579,15 @@ __metadata:
   bin:
     yaml: bin.mjs
   checksum: 10c0/e1ee78b381e5c710f715cc4082fd10fc82f7f5c92bd6f075771d20559e175616f56abf1c411f545ea0e9e16e4f84a83a50b42764af5f16ec006328ba9476bb31
+  languageName: node
+  linkType: hard
+
+"yaml@npm:^2.8.0":
+  version: 2.8.0
+  resolution: "yaml@npm:2.8.0"
+  bin:
+    yaml: bin.mjs
+  checksum: 10c0/f6f7310cf7264a8107e72c1376f4de37389945d2fb4656f8060eca83f01d2d703f9d1b925dd8f39852a57034fafefde6225409ddd9f22aebfda16c6141b71858
   languageName: node
   linkType: hard
 
