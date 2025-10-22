@@ -2722,10 +2722,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"hono@npm:^4.7.9":
-  version: 4.7.9
-  resolution: "hono@npm:4.7.9"
-  checksum: 10c0/40b0926a47af9aed859f3306fe87c24a411315db4d7538884476aac8950a9dd3d66960ee411b1ec59773f5273d94a9a49dd0861e46041b3931becd7b9c04c7f2
+"hono@npm:^4.10.2":
+  version: 4.10.2
+  resolution: "hono@npm:4.10.2"
+  checksum: 10c0/783ec7f879c8a0a389b65a92e43e15a3d60e9e67da749b88a84e763d4625c22493461d4c2c6c40068c554e27abfcf94db06a861ce94f871dd7ada2c751ad7a3b
   languageName: node
   linkType: hard
 
@@ -3880,7 +3880,7 @@ __metadata:
     date-fns: "npm:^4.1.0"
     dotenv: "npm:^16.5.0"
     eslint: "npm:^9.26.0"
-    hono: "npm:^4.7.9"
+    hono: "npm:^4.10.2"
     nodemailer: "npm:7.0.3"
     prettier: "npm:3.5.3"
     react: "npm:^19.1.0"
